@@ -9,7 +9,7 @@ IT Operations and Application Support professional with a background in banking 
 - Current learning: ServiceNow development, REST API integrations and AI-assisted IT operations
 
 ## Projects
-- Tremor Tracker — STM32, ADS1115 and I2C embedded monitoring prototype (documentation in progress)
+- Tremor Tracker — STM32F411, ADC, SPI OLED and PWM motor-control prototype (original firmware recovered; source import pending)
 - 3D Holographic Display with Gesture Controller — Raspberry Pi interactive display prototype (documentation in progress)
 
 ## Portfolio roadmap
